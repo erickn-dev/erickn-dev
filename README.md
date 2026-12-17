@@ -12,6 +12,21 @@
 
 ---
 
+## Portfólio interativo
+
+<div align="center">
+
+<a href="https://souerick.com"><img src="https://souerick.com/img/capa.jpg" alt="Capa do portfólio: mapa em pixel art com ipês, estradas e um avião" width="85%"/></a>
+
+**[souerick.com](https://souerick.com)**
+
+Um mapa em pixel art inspirado no Sertão de Pernambuco.<br/>
+Escolha o avião Carcará ou o jipe e explore meus projetos e minha trajetória.
+
+</div>
+
+---
+
 ## Sobre mim
 
 ```ts
@@ -19,6 +34,7 @@ const erick = {
   name:     "Erick Novaes",
   role:     "Full Stack Developer",
   location: "Brasil 🇧🇷",
+  website:  "https://souerick.com",
   stack: {
     backend:  ["Node.js", "PHP", "Symfony", "Python", "REST APIs"],
     frontend: ["React.js", "TanStack Router", "TypeScript"],
