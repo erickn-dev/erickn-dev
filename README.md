@@ -21,7 +21,7 @@
 **[souerick.com](https://souerick.com)**
 
 Um mapa em pixel art inspirado no Sertão de Pernambuco.<br/>
-Escolha o avião Carcará ou o jipe e explore meus projetos e minha trajetória.
+Escolha o avião Carcará ou a picape Strada e explore meus projetos e minha trajetória.
 
 </div>
 
